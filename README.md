@@ -21,7 +21,7 @@ To develop a JavaScript-based drawing application using HTML5 Canvas to draw sha
 
 ## PROGRAM
 
-<!DOCTYPE html>
+'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -357,7 +357,7 @@ window.addEventListener("resize", resizeCanvas);
 </script>
 
 </body>
-</html>
+</html>'''
 
 
 
