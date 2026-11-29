@@ -21,7 +21,6 @@ To develop a JavaScript-based drawing application using HTML5 Canvas to draw sha
 
 ## PROGRAM
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -165,43 +164,43 @@ canvas {
 
 <div class="container">
 
-<h1>🎨 Creative Drawing App</h1>
-<p class="subtitle">Express your creativity with digital drawing!</p>
+    <h1>🎨 Creative Drawing App</h1>
+    <p class="subtitle">Express your creativity with digital drawing!</p>
 
-<div class="toolbar">
+    <div class="toolbar">
 
-<div class="tool">
-<label>Select Shape</label>
-<select id="shape">
-<option value="line">Line</option>
-<option value="circle">Circle</option>
-<option value="rectangle">Rectangle</option>
-</select>
-</div>
+        <div class="tool">
+            <label>Select Shape</label>
+            <select id="shape">
+                <option value="line">Line</option>
+                <option value="circle">Circle</option>
+                <option value="rectangle">Rectangle</option>
+            </select>
+        </div>
 
-<div class="tool">
-<label>Drawing Color</label>
-<input type="color" id="color" value="#000000">
-</div>
+        <div class="tool">
+            <label>Drawing Color</label>
+            <input type="color" id="color" value="#000000">
+        </div>
 
-<div class="tool">
-<label>Line Width</label>
-<input type="range" id="width" min="1" max="30" value="5">
-<span id="widthValue">5 px</span>
-</div>
+        <div class="tool">
+            <label>Line Width</label>
+            <input type="range" id="width" min="1" max="30" value="5">
+            <span id="widthValue">5 px</span>
+        </div>
 
-<button id="erase">🧽 Erase</button>
-<button id="clear">🗑 Clear Canvas</button>
+        <button id="erase">🧽 Erase</button>
+        <button id="clear">🗑 Clear Canvas</button>
 
-</div>
+    </div>
 
-<div class="canvas-container">
-<canvas id="canvas"></canvas>
-</div>
+    <div class="canvas-container">
+        <canvas id="canvas"></canvas>
+    </div>
 
-<p class="footer">
-Designed using HTML, CSS and JavaScript
-</p>
+    <p class="footer">
+        Designed using HTML, CSS and JavaScript
+    </p>
 
 </div>
 
@@ -334,9 +333,7 @@ eraseBtn.addEventListener("click", () => {
 });
 
 clearBtn.addEventListener("click", () => {
-    ctx.clearRect(
-        0, 0, canvas.width, canvas.height
-    );
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
 
     erasing = false;
     eraseBtn.classList.remove("active");
@@ -348,6 +345,7 @@ window.addEventListener("resize", resizeCanvas);
 
 </body>
 </html>
+
 
 
 
