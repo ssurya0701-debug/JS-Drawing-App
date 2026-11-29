@@ -360,6 +360,8 @@ window.addEventListener("resize", resizeCanvas);
 
 
 ## OUTPUT
+<img width="1568" height="932" alt="Screenshot 2026-11-29 211749" src="https://github.com/user-attachments/assets/f452d5e1-9c54-4294-979c-10006bd303da" />
+
 
 
 
